@@ -4,6 +4,8 @@
 - [[1.0-Iniciar-Sesion]]
 - [[2.0-back-de-Cliente]]
 - [[3.0-back-de-Banquero]]
+- [[3.1-reporte-de-Banquero]]
 - [[4.0-back-de-Agencia]]
+- [[4.1-reporte-de-Agencia]]
 
 ![Ruleta de Animalitos Wiki Back](http://back.ruletadeanimalitos.com/assets/img/documentation/index1.png)
